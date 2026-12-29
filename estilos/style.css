@@ -32,10 +32,10 @@ section#login {
     position: absolute;
     top: 50%;
     left: 50%;
-    transform: translate(-50%, -50%);
     overflow: hidden;
     box-shadow: 2px 2px 7px rgba(0, 0, 0, 0.349);
 
+    transform: translate(-50%, -50%);
     transition: width .3s, height .3s;
     transition-timing-function: ease;
 }
@@ -66,9 +66,31 @@ div.campo {
     background-color: var(--corLilas);
     width: 100%;
     display: block;
-    height: 40px;
+    height: 50px;
     border-radius: 10px;
     margin: 5px 0px;
+}
+
+div.campo > span {
+    color: white;
+    margin-top: 6px;
+    padding: 7px;
+}
+
+div.campo > input {
+    background-color: #b3fffc;
+    border: 0px;
+    font-size: 1em;
+    height: 80%;
+    border-radius: 10px;
+    padding: 4px;
+    width: 80%;
+    outline: none;
+    transform: translateY(-6px);
+}
+
+div.campo > input:focus-within {
+    background-color: white;
 }
 
 form > input[type=submit] {
@@ -114,4 +136,6 @@ a.botao > i {
 label {
     display: none;
 }
+
+
 
